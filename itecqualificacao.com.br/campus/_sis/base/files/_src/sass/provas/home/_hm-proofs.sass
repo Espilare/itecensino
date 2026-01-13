@@ -1,0 +1,150 @@
+.pg-provas 
+    .proof
+        border: 1px solid #e6e6e6
+        border-radius: 5px
+    
+        .proof-number
+            border-bottom: 1px solid #e6e6e6
+            font-weight: 400
+            background: #f7f7f7
+
+            b
+                padding: 7px 20px
+                background: #cacaca
+                color: #000
+                height: 100%
+                display: inline-block
+                margin-right: 10px
+
+        .proof-question
+            position: relative
+
+            .title
+                font-weight: bold
+                font-size: 1.3em
+                color: #525252
+
+            .description
+                font-size: 1.2em
+                margin: 10px 0 25px 0
+
+            .options 
+                input 
+                    display: none
+
+                .checkme
+                    cursor: pointer
+                    margin: 0 
+                    margin-top: 3px
+                    color: #5867dd
+                    border-radius: 50%
+                    padding: 0
+                    width: 30px
+                    height: 30px
+                    line-height: 28px
+                    text-align: center
+                    font-weight: bold
+                    border: 2px solid #5867dd
+
+                    &:hover
+                        box-shadow: 0 0 15px 1px rgba(97, 110, 223, 0.33)
+
+                .checked
+                    .checkme
+                        background: #5867dd
+                        color: #ffffff
+
+                    .question
+                        color: #525252
+
+                .question
+                    font-weight: 500
+                    font-size: 1.1em
+
+                    p:last-of-type
+                        margin-bottom: 0
+
+            &.lose
+                .checked
+                    .checkme
+                        border-color: red
+                        background: rgb(253, 57, 111)
+
+            &.winner
+                .checked
+                    .checkme
+                        border-color: #34bfa3
+                        background: #34bfa3
+
+            
+            // BOX COM RESULTADO
+            .result
+                background: #cccccc
+                border: 1px solid transparent
+                border-radius: 5px
+
+                &.lose
+                    border-color: red
+                    background: rgba(253, 57, 111, 0.1)
+
+                &.winner
+                    border-color: #34bfa3
+                    background: rgba(52, 191, 163, 0.1)
+
+                h2
+                    font-size: 1.3em
+                    font-weight: bold
+                    letter-spacing: .05em
+                    word-spacing: .2em
+
+                p
+                    font-weight: 400
+
+                    &:last-child
+                        margin-bottom: 0
+
+                span
+                    font-weight: bold
+                    margin-bottom: 10px
+                    display: block
+
+                .checkme
+                    width: 28px
+                    height: 28px
+                    line-height: 26px
+                    pointer-events: none
+                    border-color: #34bfa3
+                    background: #34bfa3
+                    color: #ffffff
+
+                .question
+                    font-size: 1em
+
+
+        .proff-footer
+            border-top: 1px solid #e6e6e6
+            background: #f7f7f7
+                
+            .brand
+                font-weight: 500
+                color: #333333
+
+                &:hover
+                    color: #000000
+
+        // SIDEBAR
+        .proof-details
+            background: #eaeaea
+            height: 100%
+
+            span
+                font-weight: bold
+
+            p
+                margin-bottom: 20px
+                font-weight: 400
+
+            li 
+                font-weight: 400
+                margin: 10px 0
+                

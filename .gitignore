@@ -1,0 +1,33 @@
+# Arquivos de sistema e controle de hospedagem
+.ftpquota
+error_log
+.htaccess.lock*
+.htaccess.phpupgrader*
+cgi-bin/
+
+# Backups e arquivos compactados
+*.zip
+*.rar
+*.tar.gz
+*.7z
+*.bak
+*.old
+
+# Diretórios de versões antigas ou backups
+old/
+siteantigo/
+
+# PDFs grandes ou temporários (opcional, descomente se quiser ignorar todos os PDFs)
+# *.pdf
+# Específicos que parecem duplicados
+*.pdf.pdf
+
+# Arquivos de sistema operacional
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.sublime-workspace

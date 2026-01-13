@@ -1,0 +1,302 @@
+
+/*!
+ * [create] :: Lista de questoes
+ */
+.questions 
+    border: 1px solid #e2e2e2
+    background: #ececec
+    padding: 10px
+
+    .questions-ul 
+        margin: 0 !important
+
+        .quest 
+            position: relative
+            margin-top: 20px
+            list-style: none
+            border: 1px solid #e6e6e6
+            border-radius: 3px
+            padding: 10px 20px
+            margin-bottom: 15px
+            background: #fff
+
+            &:first-child
+                margin-top: 0
+
+            h1 
+                font-size: 1.3em
+                margin-bottom: 10px
+                width: calc(100% - 110px)
+            
+            .description 
+                font-size: 1em
+                font-weight: 400
+                color: #000
+                margin: 25px 0
+                    
+            &.minimize > div 
+                display: none
+
+        .button-minimize 
+            position: absolute
+            top: 10px
+            left: -15px
+            color: #1096e5
+            cursor: pointer
+            background: #fff
+            border-radius: 50%
+            padding: 0
+            height: 30px
+            width: 30px
+            display: block
+            font-size: 1em
+            border-left: 1px solid #e6e6e6
+        
+            &::before     
+                line-height: 30px
+        
+    
+    // imagens para a questão
+    .question-thumb
+        .input-file,
+        .input-file label 
+            margin-top: 0
+        
+        .input-file label 
+            border-color: #929292
+            color: #000
+            background: #f9f9f9
+        
+        .legend 
+            display: block
+            font-weight: bold
+            color: #555
+            font-size: .875em
+            margin-bottom: 10px
+
+        .legend-box
+            position: relative
+            margin-bottom: 10px 
+
+            p    
+                width: 100%
+                display: inline-block
+                float: left
+                border: 1px solid #e6e6e6
+                padding: 10px
+                font-size: .875em
+                font-weight: 400
+                text-overflow: ellipsis
+                overflow: hidden
+                white-space: nowrap
+
+                span
+                    font-weight: bold
+
+                &.w-3
+                    width: calc( 100% / 3 )
+
+                &.w-2
+                    width: 50%
+                    
+
+            &::after
+                content: ''
+                display: block
+                clear: both
+
+        
+    
+    .thumbs-list 
+        background: #f9f9f9
+        padding: 15px
+    
+        li 
+            position: relative
+            width: calc((100% / 4) - 4px)
+            display: inline-block
+            padding: 10px
+            margin: 0 2px
+            margin-bottom: 10px
+            border: 1px solid #e6e6e6
+            background: #fff
+        
+        img 
+            width: 100%
+            opacity: .8
+    
+    // acoes
+    .thumb-actions 
+        padding: 5px 0 0
+    
+    // input
+    .thumbs-list
+        .thumb-input,
+        .thumb-del 
+            display: inline-block
+
+        .thumb-input 
+            width: calc(100% - 25px)
+            height: 25px
+            padding: 0
+            background: transparent
+            border: none
+            border-bottom: 2px solid transparent
+            font-weight: 400
+            outline: none
+        
+            &:focus 
+                border-color: #60afd4
+    
+        // delete
+        .thumb-del 
+            font-size: .875em
+            color: red
+            padding: 0
+            width: 25px
+            height: 22px
+            line-height: 22px
+            text-align: right
+            opacity: .8
+        
+            &::before 
+                line-height: 22px
+        
+            &:hover 
+                opacity: 1
+                cursor: pointer
+
+        img:hover 
+            opacity: 1
+            cursor: nwse-resize
+        
+
+    // obs da questão certa
+    .questions-ul
+        .question-obs,
+        .question-options 
+            background: #fbfbfb
+            border: 1px solid #ddd
+            padding: 15px
+            margin-top: 10px
+        
+            .legend 
+                text-transform: uppercase
+                font-size: .9em
+                font-weight: bold
+                border-bottom: 1px solid #e6e6e6
+                margin-bottom: 5px
+                padding-bottom: 10px
+                display: block
+        
+        .question-obs 
+            border: 2px solid #3183a6
+            background: #e0f6ff
+        
+            .legend 
+                border-color: #3183a6
+            
+            .obs 
+                font-weight: 400
+                font-size: .95em
+                color:#000
+        
+        .ajax_modal iframe,
+        iframe 
+            background: #fff
+            border: 1px solid #ddd
+
+
+        // lista de opções
+        .question-options 
+            .single-option 
+                background: #fff
+                border: 1px solid #dddddd
+                margin-top: 10px
+                border-radius: 3px
+            
+            .option 
+                display: -webkit-flex
+                display: flex
+                -webkit-align-items: top
+                align-items: top
+            
+                > p 
+                    margin: 0
+                    position: relative
+                    padding-top: 10px
+                
+                > p:not(.description) 
+                    width: 35px
+                    height: 35px
+                    text-align: center
+                    cursor: pointer
+
+                // icones
+                .icon-pencil 
+                    color: #3085d6 
+
+                .icon-bin 
+                    color: #F45563 
+
+                .description 
+                    width: calc(100% - 105px)
+                    padding: 10px 0 10px 20px
+                    margin: 0
+                
+        .correct .label 
+            border-radius: 50%
+            border: 2px solid #3183a6
+            background-color: #fff
+            position: absolute
+            width: 20px
+            height: 20px
+            top: 10px
+            right: 0
+            cursor: pointer
+        
+        .correct .label.checked 
+            background: #3183a6 url(../_src/images/check.svg) no-repeat center center
+            background-size: 75%
+        
+        // envio de imagens
+        .option-images 
+            input 
+                display: none
+        
+            label 
+                color: #3085d6
+                cursor: pointer
+            
+                &::before 
+                    width: 35px
+                    height: 35px
+                    line-height: 35px
+                    text-align: center
+
+    // galeria de imagens
+    .option-gallery 
+        padding: 0 15px 10px
+    
+        .thumbs-list 
+            background: transparent
+            padding: 0
+
+    // Arquivos e mais
+    .questions-more 
+        .legend  
+            text-align: right 
+            margin-top: 7.5px 
+
+        .switch + label  
+            margin-top: 10px 
+
+        .input-file,
+        .btn-file 
+            display: inline-block
+            float: left
+        
+        .btn-file 
+            margin: 5px 0 0 5px !important
+            padding: 5px !important
+        

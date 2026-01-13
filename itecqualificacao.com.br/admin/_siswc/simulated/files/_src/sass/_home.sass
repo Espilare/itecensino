@@ -1,0 +1,91 @@
+
+/*!
+ * [home] :: Lista de segmentos
+ */
+.course_gerent_modules 
+    .trigger  
+        font-size: 1em !important
+        margin: 15px 0 0
+    
+    .edit_segment  
+        border-radius: 5px
+        -webkit-transform: scale(0.8)
+        -moz-transform: scale(0.8)
+        -ms-transform: scale(0.8)
+        -o-transform: scale(0.8)
+        font-weight: bold
+
+    .segment_single  
+        margin: 20px 0
+
+    .button_mini  
+        border-radius: 5px
+        font-weight: bold
+        font-size: .75em
+        padding: 5px 10px
+        margin-top: 2.5px
+
+/*!
+ * [home] :: Drag'n drop
+ */
+.course_gerent_modules.drag-active .drag, 
+.course_simulateds.drag-active .drag, 
+.course_simulateds.drag-active .drag *
+    cursor: -webkit-grab
+
+.course_gerent_modules.drag-active a,
+.course_gerent_modules.drag-active span, 
+.course_simulateds.drag-active .drag a,
+.course_simulateds.drag-active .drag span 
+    pointer-events: none
+    
+.ui-sortable.drag-active:not(.course_gerent_modules):not(.panel) 
+    background: #e9e9e9
+    border: 2px dashed #999
+
+.course_gerent_module
+    &.ui-sortable-helper 
+        box-shadow: 0 4px 10px -5px rgba(0, 0, 0, 0.3)
+
+        -webkit-transform: rotate(-.4deg)
+            -moz-transform: rotate(-.4deg)
+                -o-transform: rotate(-.4deg)
+                    transform: rotate(-.4deg)
+
+     
+@media (max-width: 860px)
+	.course_gerent_module .row_title
+        width: 100%
+        font-weight: 400
+
+/*!
+ * [home] :: Lista de simulados
+ */
+.course_gerent_module
+    &::after 
+        content: ''
+        clear: both
+        display: block
+
+    .row_title,
+    .row 
+        float: left 
+        padding-top: 5px 
+        
+    .row_title 
+        width: 50%
+        font-weight: 400
+        font-size: .975em
+        white-space: nowrap
+        display: block
+        overflow: hidden
+        text-overflow: ellipsis
+        
+    .row 
+        width: 35% 
+        float: left 
+
+        &:last-child 
+            width: 15% 
+            padding-top: 0px 
+            

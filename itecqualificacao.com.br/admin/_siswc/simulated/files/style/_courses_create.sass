@@ -1,0 +1,93 @@
+
+
+/* [curso] :: Lista de provas */
+.doc-list 
+    .doc
+        position: relative
+        height: 40px
+        border-bottom: 1px solid #e6e6e6
+        border-radius: 5px
+        display: flex
+        align-items: center
+        padding: 5px 10px
+        background: #f9f9f9
+
+        &:nth-child(even) 
+            background: #fdfdfd
+        
+        .error 
+            background: #ffa2a2
+        
+        p 
+            font-weight: 600
+            width: 350px
+            white-space: nowrap
+            overflow: hidden
+            text-overflow: ellipsis
+            font-weight: 400
+        
+        > span 
+            font-size: .75em
+            opacity: .5
+        
+    .actions 
+        position: absolute
+        right: 5px 
+        top: 50%
+        transform: translateY(-50%)
+    
+    .btn 
+        font-size: .875em
+        font-weight: 400
+
+    @media (max-width: 768px)
+        .doc-list 
+            .doc 
+                height: auto
+                border: 1px solid #e6e6e6
+
+                > * 
+                    display: block
+                    width: 100% !important
+                    text-align: center
+        
+                span 
+                    padding: 5px 10px
+        
+            .actions 
+                position: relative
+                display: block
+                right: inherit
+                top: inherit
+                transform: initial
+                margin: 10px 0
+
+/* [curso] Modal para reaproveitar cursos */
+.modal-couses--list
+    .course--item
+        padding: 10px
+        background: #f9f9f9
+        border: 1px solid #e6e6e6
+        border-radius: 5px
+
+        &:not(:first-of-type)
+            margin-top: 5px
+
+    .course--title
+        font-size: 1em
+        color: #aaaaaa
+
+    .test--title 
+        color: #588fca
+        font-size: .875em
+        margin: 5px 0 0
+
+    .course--description
+        font-size: .7em
+        margin-bottom: 5px
+
+    .label
+        font-size: .75em
+        font-style: italic
+        margin-bottom: 5px
+

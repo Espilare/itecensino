@@ -1,0 +1,123 @@
+ 
+
+/***********************************
+#### HORARIO DAS ATIVIDADES #######
+***********************************/
+
+
+
+.hr_box{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 90;
+    display: none;
+}
+
+.hr_hora_edit,
+.hr_hora_create{
+    display: none
+}
+
+.hr_box_modal{
+    margin: auto;
+    width: 500px;
+    position: relative;
+    background: #F45563;
+}
+
+.hr_box_modal_title{
+    padding: 20px;
+    font-size: 1.2em;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: center;
+    color: #fff;
+    background: #0A537D;
+}
+
+.hr_box_modal_content{
+    padding: 30px;
+    background: #fff;
+}
+
+.hr_box_modal_close{
+    position: absolute;
+    right: -5px;
+    top: -10px;
+    font-size: 1.2em;
+    color: #fff;
+    text-shadow: 1px 1px #000;
+    cursor: pointer;
+}
+
+.hr_box_modal_close:hover{
+    color: #F45563;
+}
+
+.hr_box_modal_content form input,
+.hr_box_modal_content form select{
+    margin-bottom: 20px;
+    padding: 15px;
+    font-size: 0.875rem;
+}
+
+.hr_actions img{
+    display: inline-block;
+    vertical-align: middle;
+    margin-top: -5px;
+    margin-left: 10px;
+}
+
+.hr_content{
+    float:left;
+    display: block;
+    /*width: 70%;*/
+    margin: 30px auto;
+}
+
+.hr_content h1{
+    text-align: center;
+    font-size: 1.6em;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.hr_single_hora{
+    display: block;
+    background: #fbfbfb;
+    font-size: 0.875em;
+}
+
+.hr_single_hora:nth-of-type(2n+0){
+    background: #fff;
+}
+
+.hr_single_hora .row{
+    display: inline-block;
+    vertical-align: middle;
+    width: 25%;
+    padding: 20px;
+    font-size: 0.8rem;
+    
+}
+
+.hr_single_hora .title{
+    font-weight: bold;
+}
+
+.hr_single_hora .btn{
+    font-size: 0.7em;
+    margin-left: 10px !Important;
+}
+
+.hr_single_hora_add{
+    background: #d4ddd4;
+}
+
+.hr_single_hora_add:nth-of-type(2n+0){
+    background: #e8eee8;
+}
